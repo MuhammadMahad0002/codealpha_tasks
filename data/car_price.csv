@@ -1,0 +1,801 @@
+brand,year,km_driven,fuel_type,transmission,owner,seller_type,mileage,engine,max_power,torque,seats,price
+Ford,2019,190635,Diesel,Manual,First,Individual,26.74,855.58,109.86,60.0,3,2853505
+Skoda,2021,11342,Petrol,Manual,First,Individual,19.67,1832.65,71.45,100.43,2,3117216
+Ford,2020,95594,Petrol,Automatic,First,Individual,21.34,2446.99,70.67,129.06,2,3702480
+Hyundai,2007,153518,Petrol,Manual,First,Individual,18.47,1866.91,131.03,105.27,3,2404202
+Ford,2007,170461,Diesel,Manual,First,Trustmark Dealer,17.47,1599.94,119.64,60.0,3,1965122
+Tata,2016,145154,Diesel,Manual,Third,Dealer,19.31,1801.21,97.66,117.25,2,1655150
+Mahindra,2002,99720,Petrol,Automatic,Second,Dealer,18.89,2211.38,147.11,115.65,3,1555884
+Ford,2016,69727,Diesel,Automatic,First,Individual,19.63,1007.85,111.43,60.0,3,3279760
+Volkswagen,2020,175577,CNG,Manual,Third,Dealer,25.89,1415.42,70.4,96.95,2,1385355
+Ford,2005,107041,Petrol,Manual,First,Individual,18.52,2200.73,112.13,106.89,3,2161539
+Honda,2011,57838,Petrol,Manual,First,Individual,19.18,938.99,154.98,60.0,3,3065975
+Hyundai,2020,102996,Electric,Manual,Second,Dealer,7.37,1793.01,68.61,119.69,2,2203805
+Maruti,2008,70948,Petrol,Manual,First,Dealer,19.03,1411.54,77.21,61.7,2,2456889
+Ford,2017,169164,Diesel,Automatic,First,Dealer,18.92,1272.38,115.32,70.18,3,2922116
+Maruti,2015,193429,Diesel,Automatic,First,Individual,24.45,3112.08,134.83,184.97,3,3484123
+Maruti,2007,159214,Diesel,Manual,First,Trustmark Dealer,21.57,2010.75,46.12,110.52,2,2318423
+Renault,2007,171352,Diesel,Manual,First,Individual,19.33,3427.13,100.93,201.67,3,1502389
+Hyundai,2020,105501,Diesel,Manual,First,Dealer,18.79,3339.24,138.56,181.8,3,3137041
+Tata,2000,24315,Petrol,Manual,First,Individual,14.98,3079.38,64.54,178.89,2,1298231
+Skoda,2001,71284,CNG,Manual,Second,Dealer,26.0,1491.76,40.0,71.05,2,845455
+Honda,2012,46912,Petrol,Manual,First,Trustmark Dealer,19.21,1983.88,84.48,91.11,2,3253008
+Mahindra,2021,57547,Petrol,Manual,First,Individual,17.38,3406.18,141.4,205.5,3,3449089
+Tata,2022,36287,Petrol,Automatic,Second,Individual,15.08,2808.92,49.42,143.5,2,3086959
+Volkswagen,2011,87701,Petrol,Manual,First,Dealer,21.84,1555.82,128.33,117.4,3,1961553
+Skoda,2015,40142,Petrol,Manual,First,Individual,21.1,1735.02,111.02,127.12,3,2611903
+Mahindra,2004,178469,Petrol,Manual,Third,Dealer,24.8,2462.8,116.36,140.61,3,1170601
+Hyundai,2002,132224,Petrol,Manual,Third,Individual,19.84,992.21,63.2,67.85,2,1216061
+Hyundai,2018,63552,Petrol,Manual,Second,Trustmark Dealer,21.44,1561.49,109.31,94.16,3,3012106
+Maruti,2002,88397,Petrol,Automatic,First,Trustmark Dealer,18.35,2827.35,142.37,149.39,3,2834549
+Honda,2015,84027,Petrol,Manual,First,Trustmark Dealer,17.77,3383.36,147.27,183.08,3,3711787
+Toyota,2004,65710,Petrol,Manual,Second,Dealer,16.9,2283.73,100.99,140.23,3,1937945
+Hyundai,2014,37168,Diesel,Manual,First,Individual,20.7,3019.02,125.4,158.98,3,3052775
+Tata,2007,81111,Petrol,Automatic,Third,Trustmark Dealer,17.01,1025.45,123.19,61.06,3,1869050
+Skoda,2018,31127,Petrol,Manual,First,Individual,22.81,2375.1,125.75,129.0,3,2995404
+Renault,2000,52483,LPG,Manual,Fourth & Above,Individual,22.21,3481.0,150.72,192.92,3,522877
+Hyundai,2014,129585,Diesel,Manual,Second,Dealer,21.67,2474.36,140.4,123.49,3,2152932
+Skoda,2017,60528,Petrol,Manual,First,Individual,17.06,2427.51,55.39,123.82,2,2578412
+Mahindra,2017,89161,Diesel,Automatic,First,Trustmark Dealer,18.3,1910.39,108.34,103.45,3,3571202
+Toyota,2021,167541,Diesel,Manual,First,Individual,23.03,2824.76,173.72,157.86,3,3813164
+Skoda,2009,81791,Petrol,Manual,First,Individual,20.0,2843.9,101.92,156.39,3,2006917
+Tata,2017,171914,Diesel,Manual,Third,Individual,23.94,2701.02,155.57,142.05,3,1822760
+Mahindra,2017,122084,Petrol,Manual,Third,Individual,23.51,1870.67,97.28,117.61,2,2021541
+Honda,2009,186051,Petrol,Manual,First,Trustmark Dealer,12.8,2510.18,101.98,136.22,3,2677921
+Ford,2015,38861,Petrol,Manual,First,Individual,18.81,2602.41,134.69,136.43,3,3023848
+Toyota,2017,62932,Petrol,Manual,First,Individual,17.34,2159.23,63.45,117.23,2,3529832
+Volkswagen,2021,25534,CNG,Automatic,First,Individual,29.84,1298.21,101.2,63.19,3,2990675
+Skoda,2022,110940,Diesel,Manual,First,Individual,24.6,2823.96,130.49,137.77,3,2842327
+Ford,2004,44633,Diesel,Automatic,First,Dealer,19.89,2079.72,69.4,134.53,2,1779521
+Honda,2014,149996,Diesel,Manual,First,Individual,24.13,2440.4,101.92,134.05,3,2753744
+Volkswagen,2000,11431,Petrol,Manual,First,Trustmark Dealer,19.52,3276.97,143.39,207.16,3,1383409
+Hyundai,2014,111656,Petrol,Automatic,First,Trustmark Dealer,16.27,2787.87,127.98,181.04,3,3703963
+Mahindra,2004,106159,LPG,Manual,First,Individual,28.2,2282.09,44.88,134.91,2,1242823
+Toyota,2008,154443,Diesel,Manual,First,Individual,22.51,1289.33,96.02,72.21,2,2496988
+Renault,2010,161100,Petrol,Manual,First,Trustmark Dealer,19.87,1768.84,155.79,93.23,3,2174144
+Ford,2007,81619,Petrol,Manual,Second,Dealer,19.98,1836.51,87.97,114.39,2,1651604
+Tata,2005,188568,Diesel,Manual,First,Dealer,23.9,3213.51,190.32,169.43,3,1578345
+Toyota,2022,37194,Petrol,Automatic,First,Dealer,19.26,1822.82,65.92,134.11,2,4063689
+Renault,2004,102407,Petrol,Automatic,First,Dealer,24.12,2417.38,118.77,115.29,3,1514800
+Skoda,2013,126840,CNG,Manual,First,Individual,29.93,1075.97,122.08,60.0,3,2219099
+Tata,2013,187529,LPG,Manual,First,Trustmark Dealer,29.62,1877.31,112.88,100.88,3,1919367
+Toyota,2008,31710,Petrol,Automatic,Third,Individual,21.52,2385.08,101.62,138.25,3,2244978
+Toyota,2023,69179,Diesel,Manual,First,Individual,23.34,2039.27,105.02,128.77,3,3974175
+Renault,2016,66923,Petrol,Manual,First,Dealer,17.66,2487.44,40.59,153.1,2,2122085
+Maruti,2013,145671,Diesel,Manual,First,Individual,20.93,1702.78,106.69,95.3,3,2906632
+Tata,2013,110049,CNG,Automatic,Second,Trustmark Dealer,31.67,1485.5,40.0,82.09,2,1979054
+Volkswagen,2014,118194,CNG,Manual,Second,Trustmark Dealer,28.04,2978.5,105.52,159.68,3,1691781
+Hyundai,2006,130315,Diesel,Automatic,First,Trustmark Dealer,26.1,3258.68,151.63,156.75,3,2829958
+Tata,2022,16503,CNG,Manual,Second,Individual,26.9,3431.28,124.64,183.39,3,2671048
+Ford,2016,102107,Diesel,Automatic,Second,Individual,23.85,1938.6,67.07,123.17,2,2731575
+Toyota,2009,119538,Petrol,Manual,Second,Trustmark Dealer,19.77,2421.4,132.8,118.12,3,2662314
+Skoda,2020,82796,Diesel,Manual,First,Dealer,22.56,1462.44,73.28,60.0,2,2374259
+Maruti,2006,125976,LPG,Manual,Fourth & Above,Individual,16.74,2257.58,99.15,128.42,2,1051134
+Hyundai,2008,156473,Petrol,Manual,Second,Individual,17.12,1465.29,143.35,88.09,3,2154879
+Mahindra,2001,29587,Petrol,Automatic,Fourth & Above,Dealer,19.65,1034.1,140.89,76.14,3,1096682
+Mahindra,2007,57436,Petrol,Manual,Fourth & Above,Trustmark Dealer,21.46,891.65,84.39,60.0,2,1306903
+Hyundai,2022,161114,Diesel,Manual,First,Dealer,26.04,1784.68,139.69,85.32,3,3369363
+Renault,2022,86852,Diesel,Automatic,First,Dealer,22.44,1952.41,154.69,104.11,3,3192452
+Hyundai,2022,45239,Petrol,Automatic,First,Individual,18.93,2368.04,85.86,120.08,2,4136775
+Ford,2019,150140,Petrol,Manual,First,Individual,15.99,913.65,57.67,60.0,2,2861396
+Skoda,2004,159405,Petrol,Manual,Third,Trustmark Dealer,25.93,1250.99,65.85,71.3,2,1023991
+Skoda,2010,43540,Petrol,Manual,Second,Individual,23.26,2679.26,90.07,152.51,2,1770705
+Renault,2014,16624,CNG,Automatic,First,Individual,27.46,919.82,40.0,60.0,2,2390124
+Hyundai,2023,58003,Petrol,Manual,First,Dealer,21.72,2342.56,103.22,137.01,3,3664901
+Maruti,2005,109039,CNG,Manual,First,Individual,24.49,3311.24,86.39,186.89,2,2076081
+Toyota,2010,192649,Petrol,Automatic,First,Trustmark Dealer,19.69,803.02,74.47,67.68,2,3283455
+Hyundai,2012,127216,Electric,Manual,First,Dealer,9.49,1088.85,91.74,63.63,2,2096087
+Toyota,2021,188073,Diesel,Manual,First,Dealer,22.4,1733.88,79.0,88.16,2,3129570
+Honda,2002,122935,Petrol,Manual,Second,Individual,17.3,802.78,100.98,60.0,3,1662929
+Tata,2012,172299,Diesel,Automatic,First,Trustmark Dealer,19.83,1154.6,113.25,60.0,3,2560898
+Mahindra,2014,151709,Petrol,Automatic,Second,Dealer,26.55,1229.96,40.0,65.27,2,2019190
+Ford,2002,161391,Petrol,Automatic,Fourth & Above,Individual,23.91,1468.36,134.06,60.0,3,1113425
+Mahindra,2021,71925,Diesel,Manual,Fourth & Above,Individual,27.89,1867.97,90.47,120.97,2,1776452
+Volkswagen,2007,147614,Diesel,Manual,First,Dealer,21.96,1367.94,83.02,92.99,2,1193811
+Maruti,2001,111506,CNG,Manual,Second,Individual,29.9,3017.89,74.91,167.51,2,1506713
+Tata,2005,123007,Diesel,Manual,First,Trustmark Dealer,22.44,2915.24,133.39,155.31,3,2033423
+Honda,2005,165286,Petrol,Manual,First,Dealer,17.05,3153.82,99.79,157.99,2,1926971
+Ford,2018,40717,Petrol,Manual,First,Dealer,16.47,1888.81,94.93,97.7,2,2733498
+Ford,2011,43096,LPG,Manual,Second,Dealer,24.62,2163.08,124.49,133.25,3,1916205
+Skoda,2020,85147,Diesel,Manual,Second,Dealer,18.17,2057.69,58.4,105.83,2,2110196
+Honda,2015,124352,Diesel,Manual,First,Individual,21.68,1062.96,67.87,82.61,2,2760806
+Honda,2001,28099,Diesel,Manual,First,Trustmark Dealer,22.05,2416.53,107.43,111.81,3,2148426
+Skoda,2002,93984,Petrol,Manual,Second,Individual,25.57,3361.18,79.62,173.73,2,1005662
+Toyota,2014,136122,Petrol,Automatic,Second,Dealer,18.09,1102.18,94.92,60.0,2,2800945
+Honda,2000,33200,Petrol,Automatic,First,Dealer,21.75,2027.8,107.81,80.02,3,2447443
+Honda,2022,15694,Petrol,Automatic,First,Dealer,17.13,3143.98,171.58,181.13,3,4204191
+Skoda,2010,139817,Petrol,Manual,Third,Dealer,22.32,1382.32,123.35,60.0,3,1442747
+Skoda,2001,199888,Petrol,Automatic,First,Trustmark Dealer,20.02,2793.81,151.96,150.0,3,1570965
+Mahindra,2018,163490,Diesel,Automatic,First,Trustmark Dealer,22.36,815.55,55.37,60.0,2,3040780
+Toyota,2018,83826,Petrol,Manual,First,Individual,19.51,2604.17,85.06,132.91,2,3815185
+Skoda,2007,108625,Petrol,Manual,First,Individual,23.34,2240.73,45.89,144.0,2,1700279
+Hyundai,2011,191549,Petrol,Manual,First,Dealer,18.24,3302.99,128.31,170.36,3,2344904
+Toyota,2019,137318,LPG,Manual,First,Individual,19.85,3437.16,167.32,190.42,3,3170295
+Skoda,2006,109781,Diesel,Manual,First,Individual,21.94,2976.18,135.22,155.01,3,1716561
+Ford,2021,165645,CNG,Manual,First,Dealer,31.45,3230.06,98.42,159.0,2,2521990
+Hyundai,2023,166296,Petrol,Manual,First,Dealer,25.67,1253.64,48.67,78.46,2,3173515
+Maruti,2021,14491,Diesel,Manual,First,Individual,26.38,2141.27,55.56,105.71,2,3811801
+Ford,2008,141562,Electric,Manual,First,Dealer,5.0,1014.43,101.12,60.0,3,1492030
+Volkswagen,2006,23190,Diesel,Manual,Second,Individual,25.09,2557.37,115.62,110.75,3,1450709
+Mahindra,2001,198886,Diesel,Manual,Second,Individual,22.29,3385.59,104.36,194.29,3,1052437
+Skoda,2022,153671,Petrol,Manual,Second,Trustmark Dealer,17.4,1211.52,42.96,84.83,2,2537257
+Mahindra,2021,26933,Diesel,Manual,Second,Dealer,18.79,1772.37,73.89,69.94,2,2465012
+Ford,2003,175933,Petrol,Automatic,First,Dealer,19.08,1872.38,40.0,135.86,2,1637702
+Skoda,2013,163125,Diesel,Manual,First,Individual,23.61,1734.47,73.06,96.15,2,2014976
+Volkswagen,2021,69608,Diesel,Manual,Third,Trustmark Dealer,22.86,3028.04,115.95,154.55,3,2082879
+Honda,2014,192991,Diesel,Automatic,First,Individual,13.34,1085.29,99.08,60.0,2,3224617
+Ford,2018,83427,Diesel,Manual,First,Individual,23.94,1602.86,139.27,69.7,3,3056175
+Tata,2006,141510,Petrol,Manual,Fourth & Above,Trustmark Dealer,14.4,2484.52,131.64,98.34,3,1161277
+Honda,2002,79874,Petrol,Automatic,Second,Dealer,18.91,2099.63,93.27,107.29,2,1879906
+Maruti,2012,12302,Petrol,Automatic,Second,Trustmark Dealer,16.02,2279.49,100.26,143.32,3,3317267
+Skoda,2003,174285,Petrol,Manual,Second,Dealer,18.08,3381.8,148.51,192.97,3,1119240
+Maruti,2009,186760,Petrol,Automatic,Second,Individual,16.15,1412.8,40.0,75.85,2,2493950
+Toyota,2011,107322,Diesel,Manual,First,Dealer,19.59,1600.65,136.97,106.04,3,2620709
+Tata,2010,88304,Diesel,Automatic,First,Individual,22.09,3227.03,96.97,167.23,2,2448047
+Hyundai,2002,33063,Diesel,Automatic,Second,Dealer,20.07,3445.92,153.52,211.36,3,2030634
+Hyundai,2010,18309,Petrol,Manual,First,Individual,12.5,1241.95,114.86,73.03,3,2853121
+Tata,2013,12415,Electric,Manual,First,Trustmark Dealer,5.91,2517.39,56.98,144.04,2,2251596
+Mahindra,2021,197087,LPG,Manual,First,Individual,24.44,1376.48,106.98,94.28,3,2493750
+Toyota,2000,106588,Petrol,Manual,Second,Trustmark Dealer,22.87,1232.19,105.68,64.01,3,1906560
+Toyota,2002,198443,Petrol,Manual,Second,Individual,24.01,2463.16,115.79,127.75,3,1723065
+Honda,2003,10993,Diesel,Manual,Second,Individual,21.64,1682.72,111.83,85.74,3,1877627
+Toyota,2003,83221,Diesel,Automatic,First,Individual,20.82,1846.72,89.35,116.28,2,2541341
+Tata,2023,29786,Petrol,Automatic,First,Individual,23.82,861.92,126.8,63.76,3,3924749
+Renault,2012,151725,Electric,Manual,Second,Dealer,5.0,2785.87,101.7,143.65,3,1148779
+Volkswagen,2021,132087,Petrol,Manual,Second,Individual,22.44,1836.35,85.42,129.27,2,2426805
+Skoda,2017,41405,Diesel,Manual,First,Dealer,20.25,2046.68,65.67,71.86,2,2213918
+Honda,2005,129922,Petrol,Automatic,Third,Dealer,17.61,1876.86,84.77,102.42,2,1692203
+Renault,2011,18473,Petrol,Manual,First,Dealer,18.8,1957.99,103.73,100.49,3,2094227
+Honda,2023,18835,Diesel,Manual,First,Individual,21.49,1439.32,98.92,84.43,2,3966498
+Ford,2020,19928,Petrol,Manual,Second,Trustmark Dealer,21.38,1334.86,49.39,60.0,2,3161628
+Volkswagen,2008,14186,Diesel,Manual,First,Dealer,23.12,1414.01,96.26,92.95,2,1371180
+Maruti,2016,126451,Petrol,Automatic,First,Individual,15.63,1063.42,102.46,60.0,3,3967047
+Renault,2014,107375,CNG,Manual,First,Dealer,26.06,1244.71,53.69,85.89,2,1690685
+Renault,2007,176787,CNG,Automatic,First,Individual,30.65,2254.49,90.48,109.4,2,1564838
+Volkswagen,2017,27747,Petrol,Manual,First,Individual,22.81,1546.39,68.98,100.8,2,2403210
+Renault,2017,40011,Diesel,Automatic,First,Trustmark Dealer,21.2,3455.51,140.34,185.03,3,3170630
+Toyota,2015,38899,Petrol,Manual,First,Trustmark Dealer,19.07,3411.24,160.54,191.59,3,3837133
+Hyundai,2003,199444,Electric,Manual,First,Dealer,5.0,1823.37,113.11,107.54,3,1352093
+Volkswagen,2010,181246,Diesel,Manual,First,Trustmark Dealer,22.21,1459.72,127.16,71.31,3,1945010
+Tata,2014,46339,Diesel,Manual,First,Dealer,23.29,1485.73,107.76,76.95,3,2237312
+Ford,2005,172590,Petrol,Automatic,First,Dealer,19.38,1624.34,149.53,104.77,3,1929639
+Maruti,2006,163405,Petrol,Automatic,Second,Trustmark Dealer,14.32,1412.17,45.34,63.39,2,2296257
+Honda,2016,17984,Diesel,Automatic,First,Trustmark Dealer,23.54,2835.7,108.75,169.29,3,3969284
+Honda,2013,51504,Petrol,Manual,First,Individual,13.9,3026.24,128.24,176.28,3,3355972
+Renault,2001,136882,Diesel,Automatic,First,Individual,24.2,893.61,67.92,60.0,2,1237583
+Honda,2004,123805,Petrol,Manual,Third,Dealer,20.96,1962.15,177.06,98.11,3,1351342
+Volkswagen,2018,179579,Petrol,Manual,Second,Dealer,15.96,2183.38,123.24,116.4,3,1819254
+Mahindra,2011,190600,Diesel,Automatic,First,Dealer,21.68,1777.0,95.12,88.56,2,2153965
+Skoda,2000,95588,Petrol,Manual,First,Individual,26.45,2249.92,79.66,128.21,2,1174127
+Ford,2020,93322,Petrol,Manual,First,Individual,17.26,3009.16,137.75,181.08,3,3396626
+Ford,2012,138329,Petrol,Manual,Third,Individual,23.44,3182.1,93.45,157.29,2,1804365
+Maruti,2012,146501,LPG,Automatic,Third,Individual,24.43,909.51,98.7,60.0,2,1928689
+Maruti,2003,80120,Petrol,Manual,Second,Individual,18.33,3342.66,97.64,202.24,2,2042172
+Skoda,2013,130858,CNG,Manual,Third,Dealer,28.18,1183.77,54.41,64.61,2,1190175
+Maruti,2022,119667,Petrol,Manual,First,Individual,21.57,3083.13,151.87,159.88,3,4144177
+Ford,2008,68199,Diesel,Manual,Second,Trustmark Dealer,16.54,2371.94,88.78,150.02,2,1767564
+Maruti,2023,81165,Petrol,Manual,First,Trustmark Dealer,16.11,868.71,67.13,67.43,2,4238379
+Maruti,2016,138652,Diesel,Manual,First,Trustmark Dealer,27.67,1179.49,77.83,60.0,2,3218983
+Honda,2013,15881,Petrol,Manual,First,Dealer,13.59,3230.22,104.8,188.12,3,2888517
+Volkswagen,2016,26758,Diesel,Manual,First,Trustmark Dealer,29.9,1254.51,40.0,78.85,2,2336348
+Hyundai,2012,46978,Petrol,Manual,First,Trustmark Dealer,13.06,2367.26,124.95,127.62,3,3051248
+Honda,2018,158653,Diesel,Manual,First,Dealer,27.16,1199.56,83.38,72.8,2,2872402
+Toyota,2001,147207,Diesel,Automatic,First,Dealer,22.81,1544.57,86.87,83.08,2,1904555
+Honda,2005,121858,Petrol,Manual,First,Dealer,19.72,2129.28,40.0,132.95,2,1965247
+Hyundai,2018,124402,Diesel,Automatic,First,Trustmark Dealer,17.85,1449.03,124.63,63.16,3,3772630
+Ford,2015,154893,LPG,Manual,Third,Dealer,26.28,3013.45,153.45,183.95,3,1369423
+Tata,2018,48123,Electric,Manual,First,Individual,8.63,986.38,40.61,61.25,2,2307713
+Tata,2001,29836,Petrol,Automatic,First,Dealer,25.33,2358.01,125.91,118.95,3,1740223
+Mahindra,2001,23851,Petrol,Manual,First,Individual,21.49,1668.04,86.21,68.63,2,1647783
+Toyota,2012,124663,Petrol,Manual,First,Trustmark Dealer,9.94,2381.83,108.24,121.27,3,3300536
+Hyundai,2013,166281,CNG,Manual,First,Individual,25.78,2141.08,117.81,107.34,3,2512923
+Volkswagen,2011,86464,Petrol,Manual,Second,Dealer,21.65,2374.82,108.89,99.51,3,1521878
+Volkswagen,2000,34686,Diesel,Automatic,First,Trustmark Dealer,21.66,1818.75,120.52,102.8,3,1454311
+Ford,2000,186732,CNG,Manual,First,Individual,27.49,1551.79,88.26,91.08,2,1136395
+Volkswagen,2020,100327,Diesel,Automatic,First,Individual,24.95,2085.11,96.02,119.0,2,2865283
+Volkswagen,2006,155837,Petrol,Automatic,Third,Individual,17.89,3176.42,177.76,184.76,3,1202679
+Hyundai,2008,35954,Diesel,Automatic,First,Dealer,26.64,1337.88,71.23,68.65,2,2527695
+Volkswagen,2016,31187,Diesel,Manual,Second,Individual,17.42,852.18,52.77,60.0,2,1851062
+Mahindra,2016,182152,Petrol,Automatic,Third,Individual,23.24,2028.28,80.9,98.57,2,2034297
+Mahindra,2020,24513,Petrol,Manual,First,Individual,15.38,2795.37,70.52,163.18,2,3131635
+Toyota,2003,114192,CNG,Manual,First,Trustmark Dealer,23.34,1359.16,103.06,79.43,3,2255722
+Ford,2011,20990,LPG,Automatic,Second,Trustmark Dealer,23.61,1004.13,85.61,60.0,2,2082870
+Skoda,2009,69877,Petrol,Automatic,First,Trustmark Dealer,20.32,2986.62,80.85,161.99,2,2412563
+Volkswagen,2014,21519,Diesel,Manual,Third,Individual,16.93,2854.94,95.24,163.86,2,1541097
+Mahindra,2005,186445,Diesel,Manual,First,Individual,25.26,2099.6,110.95,120.0,3,1756724
+Hyundai,2010,84453,Diesel,Manual,Second,Individual,23.64,2210.86,103.78,118.33,3,2057272
+Ford,2022,50651,Petrol,Manual,Second,Dealer,23.08,1867.06,65.16,118.44,2,2602242
+Honda,2014,54087,Petrol,Automatic,Fourth & Above,Dealer,19.92,3055.6,144.47,159.82,3,2010314
+Toyota,2023,163535,Petrol,Manual,Second,Individual,17.33,3215.54,71.53,176.75,2,3328690
+Ford,2016,130734,Petrol,Manual,First,Individual,21.35,3479.59,76.0,210.05,2,2618078
+Maruti,2017,181424,CNG,Automatic,First,Trustmark Dealer,25.59,3382.06,132.11,192.63,3,3613169
+Honda,2004,146640,Diesel,Manual,First,Trustmark Dealer,21.35,3240.15,89.28,173.47,2,2219253
+Ford,2009,178888,Diesel,Manual,First,Individual,20.71,2517.31,114.35,117.37,3,2040314
+Maruti,2002,28060,CNG,Manual,Second,Dealer,31.18,2192.28,77.47,111.51,2,1550808
+Toyota,2020,155453,Petrol,Manual,First,Individual,15.74,1422.12,55.76,96.48,2,3654458
+Ford,2017,180247,CNG,Manual,First,Individual,23.87,2858.7,87.95,139.65,2,2533153
+Ford,2009,144770,Petrol,Automatic,First,Trustmark Dealer,14.23,2728.95,131.72,144.33,3,2846745
+Volkswagen,2018,80163,LPG,Automatic,Second,Dealer,24.45,2675.41,106.9,157.14,3,1898426
+Volkswagen,2008,75614,Petrol,Automatic,Third,Dealer,20.37,3357.14,167.59,148.77,3,1387167
+Honda,2017,13051,Diesel,Manual,Second,Dealer,22.16,2706.72,202.3,183.22,4,2966745
+Toyota,2015,173901,Petrol,Automatic,First,Individual,17.56,1583.12,64.86,92.72,2,3680351
+Ford,2013,128726,Diesel,Automatic,Third,Individual,20.89,2281.92,112.53,110.47,3,1944716
+Maruti,2005,73469,Diesel,Manual,First,Dealer,20.39,2650.7,62.54,139.3,2,2031437
+Honda,2000,131929,Diesel,Manual,First,Individual,20.76,1550.2,105.06,77.66,3,1660791
+Skoda,2009,44079,Electric,Manual,First,Dealer,5.0,1735.62,146.08,73.01,3,1531979
+Volkswagen,2002,61021,Petrol,Manual,Fourth & Above,Dealer,18.75,1048.58,88.3,82.77,2,726797
+Toyota,2001,143720,Petrol,Manual,First,Dealer,21.33,1473.72,164.82,79.05,3,1949851
+Mahindra,2018,177768,Petrol,Manual,Second,Dealer,18.31,2373.9,101.3,125.66,3,2062490
+Honda,2008,169562,Petrol,Manual,Fourth & Above,Individual,18.93,1050.09,77.52,62.5,2,1334824
+Honda,2008,93293,Electric,Manual,First,Dealer,5.0,2565.78,126.99,126.52,3,1780347
+Maruti,2010,123012,Petrol,Manual,Third,Individual,13.52,2924.28,109.22,165.79,3,1786720
+Renault,2018,156441,Petrol,Manual,Second,Individual,17.74,3159.05,155.26,189.57,3,2315246
+Hyundai,2010,187893,Petrol,Automatic,First,Individual,16.93,2125.96,99.01,109.53,2,2932750
+Maruti,2005,40303,Petrol,Manual,First,Dealer,19.41,2649.86,111.7,140.77,3,2300904
+Renault,2009,111755,Petrol,Manual,Second,Dealer,20.65,3372.6,109.94,168.31,3,1339495
+Ford,2015,176500,Petrol,Manual,First,Dealer,20.1,2627.74,97.01,147.15,2,2405237
+Volkswagen,2021,66229,Petrol,Manual,Second,Individual,10.72,2799.69,96.49,155.46,2,2519567
+Mahindra,2021,25875,Petrol,Manual,Third,Individual,16.66,1400.38,79.37,113.42,2,2378357
+Ford,2014,84296,Petrol,Manual,Fourth & Above,Dealer,12.72,1958.15,138.76,135.76,3,1470031
+Maruti,2017,72234,Diesel,Manual,First,Trustmark Dealer,21.87,3319.44,181.73,187.89,3,3700670
+Toyota,2016,138990,Diesel,Automatic,Second,Dealer,23.26,1901.92,128.45,100.67,3,2940308
+Volkswagen,2021,147454,Diesel,Automatic,Second,Trustmark Dealer,15.74,2937.21,112.45,141.76,3,2687508
+Tata,2010,24382,Petrol,Automatic,Third,Individual,21.55,3413.78,50.8,190.63,2,1734981
+Hyundai,2012,162724,Petrol,Automatic,First,Individual,17.09,1805.84,58.4,96.52,2,2907214
+Honda,2010,134778,Diesel,Manual,First,Dealer,21.4,2972.14,118.39,167.5,3,2510691
+Renault,2008,120905,Diesel,Automatic,Second,Dealer,23.23,2475.28,85.3,125.33,2,1467374
+Mahindra,2016,59063,Diesel,Manual,Second,Trustmark Dealer,26.77,1628.64,106.12,114.18,3,2454191
+Renault,2007,123956,CNG,Automatic,Second,Dealer,34.23,1160.86,119.05,60.0,3,1187243
+Maruti,2005,111317,Diesel,Automatic,First,Dealer,21.56,1551.84,135.99,100.94,3,2526760
+Toyota,2014,166113,Petrol,Automatic,Second,Dealer,17.08,1386.52,101.45,60.0,3,2792444
+Tata,2014,115894,Petrol,Manual,First,Trustmark Dealer,18.01,3232.59,137.45,170.76,3,2796523
+Mahindra,2015,167063,CNG,Automatic,Second,Dealer,27.96,2342.14,88.42,112.67,2,1928667
+Toyota,2018,87142,Petrol,Manual,First,Individual,15.9,1158.14,117.77,60.63,3,3731695
+Toyota,2020,86443,Petrol,Manual,Second,Dealer,16.48,2362.87,114.7,145.78,3,2998739
+Hyundai,2022,127520,Diesel,Manual,First,Individual,21.64,3337.82,157.81,193.4,3,3568318
+Ford,2021,80893,LPG,Manual,First,Dealer,25.03,1543.28,132.39,90.94,3,2419382
+Renault,2011,18045,Diesel,Manual,Third,Individual,21.46,2028.16,66.38,120.39,2,1434935
+Skoda,2012,39201,Diesel,Manual,Third,Dealer,16.78,940.37,121.49,60.0,3,1410463
+Honda,2019,56794,Diesel,Manual,First,Trustmark Dealer,18.96,2960.2,163.16,153.76,3,3720982
+Ford,2007,188746,Diesel,Manual,First,Individual,26.91,3208.11,91.95,183.85,2,1678230
+Ford,2011,41942,Petrol,Manual,Third,Individual,22.7,3460.32,42.78,198.47,2,1624064
+Renault,2009,58727,Petrol,Manual,First,Individual,17.86,1725.14,102.84,94.41,3,1926865
+Toyota,2005,158305,Petrol,Manual,First,Individual,18.52,3457.43,149.94,213.34,3,2480840
+Hyundai,2008,46237,Petrol,Manual,Fourth & Above,Dealer,19.52,2865.93,78.82,119.47,2,1421370
+Mahindra,2018,135035,Petrol,Automatic,First,Dealer,20.3,3238.9,40.0,204.08,2,2894262
+Mahindra,2003,194344,LPG,Automatic,First,Individual,21.35,3106.5,122.49,132.25,3,1468692
+Mahindra,2007,116165,Petrol,Automatic,First,Trustmark Dealer,18.09,2769.55,130.71,124.54,3,2652104
+Volkswagen,2020,176073,Petrol,Manual,First,Trustmark Dealer,20.6,2825.72,146.26,153.29,3,2728832
+Maruti,2023,102364,LPG,Manual,First,Individual,22.88,2063.79,94.34,137.37,2,3124637
+Hyundai,2021,91697,Diesel,Automatic,Second,Individual,20.84,882.25,98.72,60.0,2,3209768
+Honda,2014,183015,Diesel,Manual,First,Individual,15.75,3065.79,171.73,145.32,3,2943919
+Maruti,2012,31202,Diesel,Manual,First,Individual,20.65,2827.08,154.12,160.36,3,3109883
+Toyota,2020,168662,LPG,Manual,First,Dealer,19.5,1563.56,88.27,60.89,2,2546740
+Hyundai,2007,187308,Petrol,Manual,Second,Individual,19.99,1549.15,106.24,98.34,3,2051723
+Skoda,2002,37028,Petrol,Automatic,First,Trustmark Dealer,19.99,3335.29,117.86,162.62,3,1878237
+Renault,2011,61860,Petrol,Manual,Third,Individual,19.79,1537.21,111.81,76.21,3,1450984
+Maruti,2014,97854,CNG,Manual,Second,Trustmark Dealer,31.81,1596.7,61.74,78.39,2,2467363
+Hyundai,2002,75000,Petrol,Automatic,First,Dealer,13.54,2130.61,107.06,128.89,3,1984959
+Toyota,2023,32150,Diesel,Automatic,First,Dealer,23.63,3016.65,125.24,194.56,3,4282368
+Hyundai,2009,72090,Petrol,Automatic,Second,Individual,15.61,1120.51,156.16,63.86,3,2634928
+Tata,2010,111135,Petrol,Manual,First,Individual,18.8,1738.3,106.59,89.4,3,2385810
+Maruti,2000,36198,Diesel,Automatic,Second,Individual,22.42,1227.42,98.1,68.72,2,1906128
+Mahindra,2016,78083,CNG,Manual,First,Individual,32.48,2910.07,115.74,147.0,3,2591418
+Toyota,2021,24547,Petrol,Manual,Third,Individual,21.29,2471.95,66.84,144.04,2,2745698
+Ford,2011,32108,Diesel,Automatic,Second,Individual,24.14,1888.66,40.83,109.93,2,2353034
+Maruti,2006,58513,Petrol,Manual,First,Dealer,17.33,1867.2,101.14,97.04,3,2349262
+Honda,2012,51816,Diesel,Automatic,First,Individual,24.68,935.58,73.13,60.0,2,3176988
+Tata,2009,69816,Petrol,Automatic,First,Individual,19.91,821.76,101.91,60.0,3,2501331
+Skoda,2017,57405,Diesel,Manual,Third,Individual,22.46,3036.92,149.28,182.07,3,2005337
+Maruti,2008,50068,CNG,Automatic,First,Individual,32.46,2026.89,45.35,108.81,2,2630908
+Volkswagen,2008,44424,Diesel,Manual,First,Dealer,18.51,1261.53,84.43,91.83,2,1461969
+Volkswagen,2013,84689,Petrol,Manual,Second,Dealer,17.55,864.01,61.6,60.0,2,1529336
+Volkswagen,2009,186114,Petrol,Manual,First,Trustmark Dealer,16.93,1469.26,120.39,66.25,3,1905355
+Mahindra,2001,21758,Diesel,Manual,Second,Individual,17.8,1051.63,91.59,60.0,2,1324485
+Maruti,2023,59283,Petrol,Manual,First,Individual,14.67,1555.31,116.05,103.74,3,4005875
+Toyota,2002,102034,Diesel,Manual,First,Individual,23.58,2278.02,100.33,112.75,3,2305950
+Hyundai,2004,167197,Diesel,Manual,Second,Individual,18.21,1129.7,58.14,66.71,2,1451577
+Volkswagen,2019,137887,CNG,Manual,First,Dealer,32.2,1530.74,47.71,97.58,2,2136730
+Tata,2020,155921,Petrol,Manual,Second,Dealer,25.68,863.54,80.28,60.0,2,2142895
+Toyota,2003,124606,Diesel,Manual,First,Individual,23.66,2908.48,84.39,166.87,2,2259653
+Tata,2010,196038,Diesel,Automatic,First,Dealer,27.0,2642.84,159.34,119.55,3,2280055
+Volkswagen,2009,141547,Petrol,Manual,Second,Individual,22.22,921.49,90.59,60.0,2,1526081
+Hyundai,2011,73074,Petrol,Manual,First,Individual,19.23,1951.28,88.09,88.11,2,2747081
+Volkswagen,2013,85597,CNG,Manual,First,Individual,30.15,3067.51,41.81,172.67,2,1786248
+Mahindra,2023,171802,Electric,Automatic,Second,Trustmark Dealer,5.0,3061.33,141.15,187.93,3,2960256
+Toyota,2003,71906,Petrol,Manual,First,Dealer,18.75,1659.31,40.0,95.58,2,2114591
+Maruti,2020,145306,Petrol,Manual,First,Dealer,20.83,1029.65,165.42,60.0,3,3490093
+Volkswagen,2007,28043,Petrol,Manual,First,Trustmark Dealer,23.26,3158.77,40.0,165.3,2,1791177
+Maruti,2001,137776,Diesel,Manual,First,Dealer,22.65,2672.24,83.31,162.51,2,1754765
+Mahindra,2018,148747,Diesel,Manual,First,Individual,28.26,3094.89,89.98,165.78,2,2697730
+Tata,2022,121257,Diesel,Manual,First,Individual,25.54,1431.1,163.82,95.27,3,3206382
+Tata,2005,57939,Petrol,Manual,Third,Trustmark Dealer,23.77,1785.02,111.0,90.39,3,1595756
+Skoda,2005,115728,Petrol,Automatic,First,Individual,15.92,2624.29,143.26,165.72,3,1925969
+Mahindra,2008,57667,Petrol,Manual,Fourth & Above,Individual,18.46,2166.02,84.66,126.0,2,1113016
+Honda,2012,31877,CNG,Manual,First,Dealer,33.98,965.9,50.11,60.0,2,2406532
+Skoda,2006,109799,Petrol,Automatic,First,Individual,18.39,2473.92,106.42,121.19,3,2066771
+Hyundai,2008,28732,Petrol,Manual,First,Dealer,21.64,1200.57,135.82,81.96,3,2462326
+Toyota,2016,109496,Petrol,Manual,First,Individual,22.08,3272.63,96.51,159.12,2,3323042
+Maruti,2022,71880,Petrol,Manual,Second,Individual,20.2,2468.42,89.35,148.38,2,3278685
+Maruti,2010,35114,Petrol,Manual,First,Individual,21.52,1834.68,100.75,96.51,3,2900832
+Skoda,2010,167004,Diesel,Manual,Second,Dealer,23.33,2917.89,150.81,137.66,3,1652573
+Ford,2018,128873,Diesel,Manual,First,Dealer,22.42,1412.29,142.84,68.79,3,2721186
+Tata,2018,151035,Petrol,Manual,First,Trustmark Dealer,16.51,2080.97,79.56,130.29,2,3084725
+Volkswagen,2013,192360,Petrol,Manual,First,Individual,25.31,923.08,98.74,60.0,2,1898077
+Maruti,2013,108526,Petrol,Manual,Fourth & Above,Dealer,21.93,1007.25,40.0,60.0,2,1623499
+Renault,2019,120127,Petrol,Automatic,First,Trustmark Dealer,20.59,1109.83,85.36,60.0,2,3178957
+Hyundai,2014,49478,Diesel,Manual,First,Dealer,28.03,2548.14,82.5,133.21,2,2664680
+Mahindra,2012,52684,Petrol,Manual,Fourth & Above,Individual,17.21,2773.35,140.94,178.21,3,1331291
+Honda,2016,191867,CNG,Manual,First,Dealer,31.42,959.78,132.5,72.02,3,2650011
+Renault,2011,148732,Diesel,Manual,First,Individual,17.93,2773.37,85.5,163.57,2,1952880
+Hyundai,2022,56322,Diesel,Manual,First,Individual,21.45,916.95,40.0,60.0,2,3532616
+Volkswagen,2020,149654,Diesel,Manual,First,Individual,27.43,2187.01,62.58,92.68,2,2396650
+Hyundai,2007,34433,Diesel,Manual,First,Dealer,19.33,1484.75,86.42,61.5,2,2183253
+Hyundai,2015,123419,CNG,Manual,Second,Trustmark Dealer,24.19,1525.75,90.49,74.48,2,2321558
+Mahindra,2020,91034,Diesel,Manual,First,Individual,17.53,1564.87,100.3,104.66,3,3031438
+Renault,2008,68672,Petrol,Manual,First,Dealer,21.97,2980.84,149.51,164.86,3,1799239
+Skoda,2008,177152,Petrol,Manual,Third,Individual,17.58,3119.6,102.82,202.33,3,1239996
+Renault,2008,154401,Petrol,Manual,First,Trustmark Dealer,20.68,1619.14,96.91,99.45,2,1803893
+Hyundai,2019,84775,Petrol,Manual,Second,Dealer,19.07,1642.91,47.82,118.83,2,2443842
+Tata,2021,87011,Petrol,Manual,Second,Trustmark Dealer,23.02,3221.89,94.55,172.12,2,2813504
+Ford,2018,159714,CNG,Manual,Second,Individual,26.92,2273.99,168.22,114.56,3,2486908
+Hyundai,2022,172132,Petrol,Manual,Second,Individual,16.59,971.95,49.78,60.0,2,2871921
+Ford,2007,175537,Petrol,Automatic,Second,Trustmark Dealer,16.72,2546.46,110.53,162.17,3,2239301
+Ford,2000,100340,CNG,Manual,First,Trustmark Dealer,23.97,2745.04,106.52,188.25,3,1547516
+Toyota,2015,167616,Diesel,Manual,Second,Dealer,19.07,3174.05,163.81,166.0,3,2506260
+Hyundai,2014,23474,Petrol,Automatic,First,Dealer,21.88,1157.18,94.61,64.55,2,3236969
+Honda,2016,52088,Petrol,Manual,First,Individual,18.57,889.82,42.56,60.0,2,3152183
+Mahindra,2001,23939,Diesel,Manual,First,Individual,20.13,3014.68,136.7,150.88,3,1893953
+Skoda,2022,152901,Diesel,Manual,First,Trustmark Dealer,24.38,1731.55,96.31,74.1,2,2892701
+Honda,2021,170337,Diesel,Manual,First,Individual,22.97,1962.45,108.48,108.44,3,3346452
+Maruti,2009,31014,Petrol,Automatic,First,Individual,22.76,1721.36,79.37,123.24,2,3224991
+Hyundai,2022,137601,Petrol,Manual,First,Trustmark Dealer,20.94,1554.5,40.0,90.55,2,3633929
+Hyundai,2010,60744,Diesel,Automatic,First,Trustmark Dealer,22.35,1299.28,60.0,61.3,2,2988029
+Mahindra,2010,182006,Petrol,Manual,First,Trustmark Dealer,18.55,1604.78,81.27,74.45,2,2159131
+Mahindra,2002,130632,Petrol,Manual,Third,Individual,19.54,1010.21,121.25,60.0,3,1182699
+Renault,2015,31956,CNG,Manual,First,Trustmark Dealer,28.16,2160.01,98.69,113.72,2,2503243
+Hyundai,2009,46911,Petrol,Automatic,Second,Individual,16.62,1884.04,105.43,94.12,3,2705928
+Ford,2012,191573,LPG,Manual,First,Individual,23.67,1181.24,82.69,60.0,2,1898030
+Ford,2015,157294,Petrol,Manual,First,Individual,19.84,2982.32,137.59,160.99,3,2788043
+Mahindra,2006,127641,CNG,Manual,First,Individual,29.38,2575.97,95.45,152.5,2,1715721
+Maruti,2013,99548,Petrol,Manual,First,Individual,17.85,995.15,42.53,71.43,2,3002419
+Toyota,2005,48408,Diesel,Manual,First,Individual,21.04,1462.99,128.41,72.4,3,2684924
+Hyundai,2015,120497,Diesel,Manual,First,Individual,19.22,2418.31,142.35,136.13,3,2972160
+Honda,2017,105381,Diesel,Manual,First,Individual,17.48,3156.09,121.21,173.18,3,3186210
+Maruti,2017,167583,Petrol,Automatic,First,Individual,13.61,2757.8,88.53,159.28,2,3809009
+Honda,2020,124262,Petrol,Manual,First,Dealer,17.89,968.77,80.28,73.43,2,2997728
+Mahindra,2015,101255,Diesel,Manual,First,Dealer,20.6,1827.3,100.96,101.66,3,2293602
+Hyundai,2013,163064,Petrol,Automatic,First,Dealer,22.43,2179.62,136.85,110.45,3,2969249
+Ford,2014,73395,Petrol,Manual,Second,Trustmark Dealer,18.96,2692.34,129.07,144.31,3,2687937
+Mahindra,2012,180505,Petrol,Manual,Second,Dealer,17.21,3107.28,41.9,183.7,2,1644239
+Ford,2004,44545,Petrol,Manual,Second,Dealer,15.5,1371.71,103.19,74.05,3,1552275
+Renault,2009,136716,Petrol,Automatic,Second,Trustmark Dealer,13.93,942.63,86.94,60.0,2,1834426
+Tata,2000,117239,Diesel,Manual,First,Dealer,22.23,2397.64,113.69,140.39,3,1075081
+Volkswagen,2001,110444,Petrol,Manual,First,Trustmark Dealer,24.77,1981.84,73.49,115.65,2,908453
+Ford,2019,185302,Diesel,Manual,Second,Individual,15.77,3285.45,113.67,181.14,3,2456106
+Renault,2018,26226,Electric,Manual,Second,Individual,5.0,1002.22,65.14,60.0,2,1779627
+Honda,2009,21769,Diesel,Manual,First,Individual,21.76,3078.78,102.81,161.52,3,2600456
+Tata,2018,119746,Diesel,Manual,First,Individual,19.66,2869.81,109.25,162.05,3,2831261
+Honda,2009,129846,Petrol,Manual,Second,Individual,20.55,951.81,74.63,65.45,2,2168649
+Mahindra,2012,70303,Petrol,Manual,First,Dealer,19.72,2238.63,112.57,129.48,3,2423635
+Ford,2023,75713,Petrol,Automatic,Second,Individual,14.89,2741.93,113.12,137.07,3,3445671
+Renault,2006,154476,Diesel,Manual,First,Dealer,17.39,2464.88,106.63,134.17,3,1315347
+Maruti,2006,49728,Petrol,Manual,Second,Individual,17.91,892.96,81.88,68.78,2,2159477
+Volkswagen,2011,86575,Diesel,Manual,First,Trustmark Dealer,21.3,2117.92,65.98,145.51,2,1792393
+Volkswagen,2007,185496,Electric,Manual,First,Individual,5.0,1349.42,72.42,72.23,2,1061555
+Hyundai,2003,129485,Diesel,Automatic,Second,Dealer,18.14,2401.25,136.23,115.38,3,1746721
+Skoda,2015,21107,Petrol,Manual,First,Individual,17.18,2374.93,98.5,155.89,2,2699797
+Maruti,2008,121206,Petrol,Automatic,First,Dealer,23.99,1638.93,93.17,107.53,2,2709646
+Skoda,2015,111869,Diesel,Manual,Third,Individual,26.86,2660.63,109.27,132.07,3,1652922
+Honda,2011,48758,CNG,Manual,First,Trustmark Dealer,22.41,2067.4,93.38,107.22,2,2834855
+Honda,2003,145922,Electric,Manual,First,Individual,8.42,819.28,68.02,60.0,2,1554208
+Skoda,2009,58402,Petrol,Automatic,First,Individual,19.33,2867.84,121.34,167.86,3,2438573
+Tata,2003,116767,Petrol,Manual,First,Dealer,21.69,2920.01,111.44,170.78,3,1455675
+Ford,2019,96036,Petrol,Automatic,First,Dealer,16.04,1893.42,66.31,92.23,2,3217331
+Mahindra,2012,59170,Petrol,Manual,First,Trustmark Dealer,18.52,2341.31,115.02,129.45,3,2824038
+Hyundai,2003,152252,Petrol,Automatic,Fourth & Above,Individual,18.77,1080.14,78.78,60.0,2,1160785
+Hyundai,2016,171850,CNG,Manual,Third,Individual,28.53,2950.94,40.27,181.26,2,1713279
+Maruti,2009,59561,Petrol,Manual,First,Individual,19.22,3131.27,128.11,175.36,3,2853856
+Mahindra,2001,80688,Petrol,Manual,First,Trustmark Dealer,21.28,3409.88,109.4,159.23,3,1681358
+Mahindra,2022,32710,Petrol,Manual,Second,Individual,19.24,818.35,84.3,60.0,2,3053242
+Skoda,2016,55904,Diesel,Automatic,Second,Individual,20.63,2409.59,115.71,120.16,3,2587001
+Mahindra,2017,89304,Petrol,Automatic,Second,Individual,18.91,1394.24,64.88,84.78,2,2750475
+Renault,2016,61517,Diesel,Automatic,First,Dealer,21.33,1999.87,134.63,126.25,3,2523156
+Renault,2011,92123,Petrol,Automatic,First,Dealer,17.33,2516.21,84.94,129.12,2,2033935
+Mahindra,2014,36040,CNG,Automatic,Fourth & Above,Trustmark Dealer,28.48,2234.99,64.85,88.88,2,1529211
+Tata,2002,59534,Diesel,Automatic,First,Dealer,20.65,873.12,139.52,60.0,3,1635842
+Honda,2001,59040,Petrol,Manual,Third,Trustmark Dealer,17.19,2894.87,119.96,168.09,3,1653847
+Maruti,2007,119697,Diesel,Manual,First,Individual,19.98,1974.54,110.32,114.54,3,2332174
+Hyundai,2022,41037,Petrol,Manual,Third,Dealer,16.09,2553.8,102.89,142.82,3,2421636
+Skoda,2012,19368,Petrol,Manual,First,Individual,19.44,3054.43,130.38,158.64,3,2512469
+Mahindra,2018,92983,Petrol,Automatic,Second,Dealer,17.61,1739.01,51.32,106.93,2,2580643
+Tata,2006,155896,Diesel,Manual,First,Individual,22.42,3027.6,99.48,164.78,2,1729122
+Skoda,2017,69214,Diesel,Manual,Fourth & Above,Individual,15.43,2642.78,103.59,164.18,3,1523962
+Renault,2004,33797,Diesel,Manual,First,Trustmark Dealer,21.62,2040.12,133.62,115.61,3,1634883
+Skoda,2005,169379,CNG,Manual,First,Individual,29.66,931.67,93.38,60.0,2,1413810
+Volkswagen,2014,139919,Diesel,Automatic,Third,Individual,23.72,1870.79,98.26,103.98,2,1515202
+Toyota,2000,112858,Petrol,Automatic,Fourth & Above,Individual,21.12,2732.18,92.98,160.36,2,1319231
+Volkswagen,2013,68104,Diesel,Manual,First,Dealer,18.12,2426.09,74.94,149.77,2,1748580
+Hyundai,2022,163747,Diesel,Manual,Fourth & Above,Individual,21.86,889.13,77.19,60.0,2,1870957
+Skoda,2012,50225,Petrol,Automatic,First,Trustmark Dealer,20.19,1428.77,59.7,85.66,2,2599926
+Skoda,2018,183210,LPG,Manual,First,Trustmark Dealer,21.52,1499.2,129.06,79.21,3,2260144
+Hyundai,2008,126599,Petrol,Manual,Second,Individual,10.99,991.8,135.95,60.0,3,2237513
+Skoda,2018,161159,Petrol,Manual,Second,Individual,23.04,2250.64,62.92,141.49,2,2239485
+Ford,2021,42717,Petrol,Manual,First,Individual,15.85,818.47,63.51,74.18,2,3335488
+Skoda,2014,178538,Petrol,Manual,Third,Trustmark Dealer,17.16,1387.92,40.0,78.36,2,1468397
+Skoda,2010,43208,CNG,Automatic,First,Individual,29.23,2509.58,89.71,123.64,2,2275875
+Honda,2017,96971,Petrol,Automatic,Third,Trustmark Dealer,18.5,924.73,86.55,63.14,2,2823966
+Volkswagen,2005,24591,Petrol,Manual,First,Individual,20.86,3468.92,157.69,183.18,3,1734987
+Tata,2017,61626,CNG,Manual,First,Individual,28.08,1923.63,90.98,97.3,2,2611685
+Volkswagen,2011,32871,Diesel,Automatic,First,Trustmark Dealer,27.33,2776.06,101.82,145.79,3,2349509
+Ford,2005,120625,Petrol,Manual,Second,Trustmark Dealer,15.59,3205.76,66.9,185.19,2,1735565
+Hyundai,2017,37419,Petrol,Manual,Third,Individual,21.06,1664.04,66.79,72.72,2,2290145
+Honda,2007,174120,Petrol,Automatic,First,Individual,19.17,2029.57,88.15,108.03,2,2672316
+Volkswagen,2000,94111,Diesel,Manual,Second,Dealer,20.0,2495.68,89.45,132.66,2,828037
+Maruti,2010,95136,Petrol,Manual,Second,Individual,18.98,2111.89,104.02,128.36,3,2491684
+Mahindra,2009,146552,Diesel,Manual,First,Individual,22.85,1705.6,94.4,94.49,2,2061271
+Mahindra,2018,34582,Petrol,Manual,Second,Individual,16.93,1244.33,106.29,79.21,3,2691709
+Hyundai,2002,108281,Petrol,Automatic,Second,Individual,16.23,3407.76,124.2,194.63,3,1886283
+Honda,2004,194840,Petrol,Manual,First,Dealer,18.79,1395.89,77.44,79.05,2,1805602
+Tata,2015,63444,Petrol,Manual,First,Trustmark Dealer,18.75,1713.97,100.0,89.86,3,2883647
+Volkswagen,2015,18523,Diesel,Manual,First,Dealer,20.8,3357.31,161.66,205.76,3,2197616
+Maruti,2007,74879,Petrol,Automatic,First,Dealer,13.07,3405.31,150.6,177.11,3,2756399
+Ford,2001,143259,Petrol,Manual,First,Individual,21.57,2601.8,123.28,148.17,3,1602105
+Volkswagen,2002,133168,Petrol,Automatic,Second,Individual,19.07,996.83,98.65,60.0,2,1139317
+Tata,2020,187539,Petrol,Automatic,Third,Dealer,22.06,1503.82,106.0,80.8,3,2116908
+Renault,2017,13024,Diesel,Automatic,Third,Dealer,21.18,1664.15,84.3,102.17,2,1898488
+Honda,2004,34150,Petrol,Manual,Second,Dealer,19.05,2999.49,82.75,165.31,2,1854331
+Honda,2018,161403,Petrol,Automatic,First,Individual,25.41,3323.26,156.39,188.75,3,4021370
+Renault,2004,110274,Diesel,Automatic,Second,Individual,20.24,2007.85,119.0,120.4,3,1308515
+Renault,2011,66713,Diesel,Manual,First,Individual,16.62,2773.73,115.01,155.92,3,2020397
+Honda,2005,64357,Diesel,Automatic,Third,Dealer,25.97,2644.98,109.01,152.36,3,1662274
+Skoda,2016,108649,Petrol,Manual,First,Dealer,16.36,893.56,115.11,60.0,3,2313485
+Mahindra,2009,110332,Petrol,Manual,First,Trustmark Dealer,19.85,2764.35,138.79,155.29,3,2363243
+Toyota,2014,177229,Petrol,Manual,Second,Dealer,17.03,3093.55,123.53,139.33,3,2677074
+Renault,2010,158800,Petrol,Manual,First,Dealer,19.33,2258.59,119.38,137.28,3,1814440
+Mahindra,2020,39409,Petrol,Manual,First,Individual,11.28,3463.74,109.74,192.71,3,3303676
+Hyundai,2005,110131,Diesel,Manual,First,Individual,17.98,1114.1,103.68,70.04,3,2180487
+Mahindra,2017,27578,Petrol,Manual,Fourth & Above,Individual,16.13,3285.7,127.37,181.52,3,1822460
+Honda,2009,59125,Petrol,Manual,First,Individual,18.24,1746.92,64.2,106.14,2,2729494
+Ford,2014,12909,Diesel,Manual,First,Trustmark Dealer,20.52,1276.39,89.21,70.93,2,2675231
+Toyota,2002,105220,Petrol,Automatic,First,Individual,13.48,2597.74,65.33,132.87,2,2434511
+Volkswagen,2015,88879,Petrol,Manual,First,Individual,21.87,1575.34,94.79,75.31,2,2256343
+Tata,2020,137891,Electric,Automatic,First,Dealer,5.0,3238.18,76.64,188.92,2,2369133
+Hyundai,2008,136240,Petrol,Automatic,Fourth & Above,Dealer,23.2,3093.57,161.31,190.93,3,1471424
+Maruti,2010,82949,Petrol,Manual,First,Dealer,18.25,2810.41,93.36,169.73,2,2465777
+Hyundai,2013,13365,Diesel,Manual,Second,Individual,22.51,836.49,171.87,64.48,3,2471616
+Maruti,2014,101931,Diesel,Manual,First,Individual,16.49,1027.8,107.84,73.68,3,3180886
+Honda,2014,25480,Petrol,Automatic,First,Individual,19.94,2173.51,153.08,131.66,3,3839645
+Renault,2021,97535,Petrol,Manual,Second,Dealer,18.07,997.33,118.79,78.83,3,2343820
+Ford,2022,157415,Petrol,Manual,Fourth & Above,Trustmark Dealer,15.96,3090.9,93.61,171.38,2,1976255
+Hyundai,2014,41211,Diesel,Automatic,Second,Individual,24.19,3413.23,141.35,191.22,3,3066925
+Volkswagen,2018,56864,Petrol,Manual,First,Dealer,20.5,1037.98,40.0,79.71,2,2199805
+Skoda,2011,62799,Petrol,Manual,First,Trustmark Dealer,21.19,1349.48,97.78,69.34,2,2360853
+Toyota,2008,152140,Petrol,Manual,First,Individual,21.1,2892.31,100.11,171.45,3,2774695
+Honda,2002,73905,Diesel,Manual,Second,Individual,21.89,1288.36,138.37,60.0,3,1900543
+Toyota,2005,116807,Diesel,Manual,First,Dealer,24.87,3415.8,194.98,176.84,3,2324351
+Hyundai,2017,199401,Petrol,Manual,Third,Individual,14.82,910.92,131.79,60.0,3,2119620
+Maruti,2009,102482,Diesel,Automatic,First,Individual,21.2,2950.42,73.98,193.07,2,3005552
+Maruti,2007,112615,Diesel,Automatic,Second,Individual,23.2,1103.44,88.16,60.0,2,2197258
+Maruti,2016,124720,Petrol,Manual,First,Trustmark Dealer,18.02,869.77,51.93,60.0,2,3303120
+Maruti,2006,100146,Petrol,Manual,Second,Dealer,17.99,2913.69,114.84,166.14,3,2021708
+Hyundai,2006,196344,Petrol,Manual,First,Dealer,17.73,3072.36,144.83,182.6,3,2019880
+Skoda,2006,185804,CNG,Manual,First,Dealer,28.96,2309.17,96.16,130.66,2,1035265
+Maruti,2000,105528,Petrol,Manual,First,Dealer,18.72,2854.72,110.3,143.79,3,1979967
+Honda,2004,177467,Diesel,Manual,First,Dealer,23.47,1115.06,76.4,60.0,2,1855818
+Ford,2019,95947,Petrol,Manual,Fourth & Above,Trustmark Dealer,18.51,3299.07,99.18,213.28,2,1829332
+Mahindra,2009,137139,Petrol,Manual,First,Individual,18.32,1614.49,134.38,104.24,3,2239165
+Maruti,2007,111361,Diesel,Manual,Second,Dealer,24.17,1632.55,100.32,95.2,3,1951595
+Mahindra,2000,29350,Diesel,Manual,First,Dealer,20.28,1897.19,112.5,148.38,3,1336642
+Honda,2011,23511,Petrol,Automatic,First,Trustmark Dealer,21.27,3359.23,119.99,183.61,3,3660728
+Volkswagen,2009,95462,Diesel,Automatic,First,Trustmark Dealer,20.2,3226.21,75.63,182.09,2,2038674
+Ford,2014,174349,Petrol,Manual,First,Individual,16.55,1164.44,50.45,73.22,2,2326894
+Hyundai,2020,151825,CNG,Automatic,First,Dealer,31.28,1465.14,64.54,86.0,2,3152164
+Skoda,2001,110240,Diesel,Manual,Third,Individual,17.59,2267.41,70.13,134.87,2,690716
+Skoda,2018,78185,Diesel,Manual,First,Individual,25.27,2955.91,109.62,149.1,3,2617545
+Honda,2008,54094,Diesel,Automatic,Third,Individual,21.61,1422.98,69.79,92.87,2,1929853
+Tata,2021,91257,Diesel,Manual,First,Individual,17.47,3320.33,117.19,167.85,3,3010656
+Volkswagen,2012,10727,Petrol,Automatic,First,Individual,22.25,2088.2,104.63,90.71,3,2545223
+Volkswagen,2022,26426,Petrol,Manual,Second,Dealer,16.68,1242.97,70.71,82.04,2,2203099
+Honda,2003,126039,Petrol,Manual,First,Trustmark Dealer,19.38,2978.3,95.2,175.8,2,2045045
+Maruti,2006,114941,Diesel,Manual,First,Dealer,16.01,1698.98,142.44,76.86,3,2313852
+Ford,2015,45705,Petrol,Manual,First,Dealer,20.72,2928.68,45.34,164.86,2,2646329
+Mahindra,2016,136639,CNG,Manual,First,Dealer,28.44,2985.45,123.47,175.49,3,2377289
+Hyundai,2009,33642,LPG,Manual,Third,Individual,23.39,1780.97,90.07,84.99,2,1458337
+Honda,2019,183802,Petrol,Manual,First,Trustmark Dealer,17.93,2011.9,58.19,100.16,2,3441516
+Ford,2016,141066,Diesel,Manual,First,Dealer,18.16,3156.64,103.17,165.09,3,2526468
+Volkswagen,2001,68215,Petrol,Manual,First,Dealer,15.25,1569.27,54.73,66.32,2,944079
+Skoda,2004,155774,Petrol,Manual,First,Trustmark Dealer,16.06,2176.96,87.77,133.62,2,1444990
+Hyundai,2016,180284,CNG,Manual,First,Individual,25.94,902.02,54.01,60.0,2,2656615
+Maruti,2003,162363,CNG,Manual,First,Trustmark Dealer,26.19,1588.04,63.82,81.11,2,1833924
+Renault,2005,88269,LPG,Manual,First,Dealer,20.67,1888.2,100.65,123.92,3,1242510
+Mahindra,2009,27768,Petrol,Manual,Third,Individual,22.27,2144.46,76.72,132.3,2,1566578
+Honda,2014,117601,Diesel,Manual,First,Trustmark Dealer,14.14,819.16,47.57,60.0,2,3041475
+Toyota,2016,143499,LPG,Manual,First,Trustmark Dealer,17.88,1141.45,115.14,60.0,3,2984302
+Ford,2014,47796,Diesel,Manual,First,Dealer,26.74,3035.4,107.33,169.43,3,2362873
+Volkswagen,2001,99789,CNG,Manual,Second,Individual,29.03,1741.66,97.26,82.91,2,870168
+Volkswagen,2017,183199,Petrol,Manual,First,Individual,20.51,1746.74,112.0,105.28,3,2159681
+Honda,2004,57591,CNG,Manual,First,Dealer,26.85,1012.05,90.43,75.04,2,1800178
+Maruti,2017,192322,Diesel,Manual,First,Individual,21.91,1211.02,95.73,60.0,2,3165438
+Volkswagen,2012,94688,CNG,Manual,First,Dealer,31.38,1865.98,106.46,88.04,3,1740463
+Volkswagen,2002,148609,Petrol,Manual,First,Trustmark Dealer,21.31,2106.25,100.06,100.16,3,1187183
+Maruti,2015,12883,Petrol,Manual,Second,Individual,15.71,1454.19,41.16,80.6,2,2895758
+Ford,2003,194862,Petrol,Automatic,First,Trustmark Dealer,19.58,824.3,110.08,60.0,3,1899112
+Hyundai,2018,13488,Diesel,Manual,First,Individual,19.74,1763.15,111.93,114.38,3,3403064
+Mahindra,2006,179052,Petrol,Manual,Fourth & Above,Dealer,18.44,876.12,77.03,60.0,2,839925
+Toyota,2022,29968,Diesel,Manual,Second,Individual,20.03,2886.78,127.56,181.3,3,3391812
+Skoda,2000,23387,Petrol,Manual,Third,Individual,24.98,1237.9,71.9,93.82,2,885147
+Volkswagen,2006,149888,Diesel,Manual,First,Dealer,22.39,2490.46,97.02,137.19,2,1289778
+Honda,2018,29752,LPG,Automatic,First,Trustmark Dealer,13.5,1648.97,134.51,114.68,3,3624420
+Ford,2018,145113,Petrol,Automatic,First,Individual,18.68,3194.45,66.33,196.37,2,3288862
+Skoda,2012,198420,Diesel,Manual,First,Individual,26.16,2882.31,103.81,132.57,3,2087297
+Skoda,2007,116379,Petrol,Manual,First,Trustmark Dealer,15.75,2868.62,113.71,143.51,3,1890383
+Maruti,2008,65736,Petrol,Manual,Second,Individual,20.18,1079.48,98.02,60.0,2,2300353
+Skoda,2021,58484,CNG,Manual,First,Individual,25.72,2864.54,105.26,166.64,3,2776404
+Volkswagen,2002,142217,Petrol,Automatic,Fourth & Above,Dealer,19.19,2677.61,97.97,188.71,2,475817
+Honda,2000,168309,LPG,Manual,First,Individual,24.99,1903.74,81.11,122.21,2,1306174
+Hyundai,2019,102123,Petrol,Manual,Fourth & Above,Dealer,18.83,3162.52,102.96,165.33,3,1678327
+Maruti,2005,19586,Petrol,Automatic,First,Trustmark Dealer,19.23,1720.75,111.49,95.48,3,3259254
+Maruti,2009,195870,Petrol,Manual,First,Dealer,18.41,1541.7,58.86,99.29,2,2172007
+Skoda,2014,156431,Petrol,Manual,Second,Trustmark Dealer,16.19,1665.98,99.88,86.19,2,2059180
+Tata,2021,50767,Diesel,Manual,First,Individual,15.45,1431.96,103.69,85.62,3,3291384
+Honda,2021,141834,Petrol,Manual,First,Individual,24.55,3339.73,109.24,179.41,3,3670264
+Toyota,2003,138969,Petrol,Automatic,Second,Individual,21.57,1853.23,56.59,111.27,2,2047494
+Volkswagen,2012,107787,Petrol,Manual,First,Individual,13.87,1510.17,69.94,76.66,2,1850128
+Ford,2008,139936,Diesel,Automatic,Second,Dealer,17.59,3216.15,146.41,176.55,3,1909944
+Toyota,2010,164396,Petrol,Manual,Second,Individual,15.92,2066.41,109.09,153.51,3,2459913
+Tata,2023,43385,Diesel,Manual,First,Individual,21.82,2267.2,147.28,110.87,3,3310019
+Skoda,2007,94332,Petrol,Manual,First,Dealer,24.17,948.8,87.22,60.0,2,1642837
+Toyota,2011,170160,Diesel,Automatic,First,Individual,22.32,2016.91,109.06,119.53,3,3266914
+Honda,2020,168379,Petrol,Automatic,First,Dealer,16.26,1584.95,90.59,92.36,2,3661981
+Maruti,2012,175010,CNG,Automatic,Second,Individual,24.23,854.12,40.0,72.41,2,2473864
+Renault,2009,113394,Petrol,Manual,First,Dealer,19.67,1473.99,76.21,83.7,2,1621612
+Ford,2023,173161,Diesel,Manual,First,Individual,22.26,3141.12,196.34,171.04,3,3470425
+Toyota,2000,62485,Diesel,Manual,Second,Individual,22.48,1302.02,123.27,71.09,3,1687372
+Skoda,2022,102778,Petrol,Manual,Second,Dealer,22.55,2576.03,77.45,151.94,2,2374228
+Volkswagen,2012,91226,Petrol,Manual,Second,Individual,17.4,898.9,40.0,60.0,2,1588636
+Volkswagen,2000,21631,Diesel,Automatic,First,Individual,19.85,3040.04,143.89,171.06,3,1435764
+Honda,2007,110832,Petrol,Manual,First,Individual,22.77,877.14,88.79,60.0,2,2564208
+Renault,2007,20479,CNG,Manual,First,Dealer,29.34,822.56,52.18,60.0,2,1308063
+Honda,2000,137638,Petrol,Manual,First,Dealer,16.51,2772.83,161.46,140.55,3,1810556
+Ford,2004,147733,CNG,Manual,Fourth & Above,Individual,30.82,1277.04,41.46,83.19,2,840823
+Volkswagen,2006,45701,Diesel,Manual,First,Individual,17.69,2010.7,86.78,127.69,2,1437211
+Volkswagen,2012,173596,Diesel,Manual,Second,Dealer,24.37,1989.17,113.01,113.15,3,1459502
+Maruti,2023,71860,Electric,Manual,First,Individual,5.0,864.49,86.58,60.0,2,3126707
+Toyota,2021,140937,Diesel,Manual,First,Dealer,24.46,2734.08,139.53,146.19,3,3538252
+Ford,2022,128078,Diesel,Manual,First,Individual,26.13,3151.61,151.88,191.1,3,3279441
+Renault,2010,197402,Diesel,Automatic,First,Individual,22.8,1265.61,88.65,91.58,2,2070867
+Ford,2017,151972,Petrol,Manual,Second,Individual,17.98,2401.06,119.05,134.83,3,2573034
+Skoda,2015,75356,Petrol,Automatic,Second,Dealer,17.67,883.85,75.98,71.84,2,2189700
+Volkswagen,2020,72070,Petrol,Manual,First,Individual,20.32,1183.78,60.69,60.0,2,2691385
+Maruti,2007,30830,Diesel,Automatic,First,Individual,21.01,2977.54,173.53,140.24,3,3099151
+Toyota,2020,108124,Diesel,Manual,First,Dealer,22.83,3472.29,116.17,176.85,3,3108902
+Hyundai,2009,135850,Petrol,Manual,First,Individual,21.47,1507.49,64.5,89.85,2,2276374
+Ford,2010,145531,Diesel,Manual,First,Individual,22.91,2160.5,89.99,103.77,2,2240090
+Skoda,2002,14891,Petrol,Automatic,Third,Dealer,17.55,3173.85,113.23,142.48,3,1150903
+Toyota,2000,84473,Petrol,Automatic,Second,Trustmark Dealer,17.69,3110.72,102.68,156.32,3,2284988
+Renault,2004,197406,Petrol,Manual,First,Dealer,17.68,856.46,99.09,60.0,2,1027400
+Toyota,2001,188702,CNG,Manual,First,Individual,32.74,2019.43,70.94,121.74,2,1563517
+Honda,2017,164586,Petrol,Manual,Second,Individual,11.61,1438.73,64.53,69.57,2,2708983
+Tata,2021,103862,Petrol,Manual,First,Dealer,16.98,2138.27,127.8,90.66,3,2744591
+Volkswagen,2010,47370,Petrol,Manual,First,Dealer,17.34,1766.17,60.58,98.46,2,1776426
+Hyundai,2015,83539,Diesel,Manual,First,Individual,24.95,1082.58,94.02,60.0,2,2958363
+Toyota,2015,118530,CNG,Manual,First,Dealer,30.88,3453.24,109.56,167.67,3,2592259
+Maruti,2018,158520,Diesel,Manual,First,Individual,24.69,1036.45,71.6,65.7,2,3273141
+Maruti,2006,10446,Petrol,Manual,First,Individual,24.3,2722.59,75.91,140.67,2,2675732
+Toyota,2022,123377,Petrol,Manual,First,Dealer,13.59,2083.47,131.05,135.44,3,3501734
+Maruti,2016,82467,Petrol,Manual,Second,Trustmark Dealer,19.45,954.26,62.1,60.0,2,3040716
+Ford,2010,17332,CNG,Manual,First,Individual,26.79,1542.22,84.67,83.66,2,2231157
+Tata,2020,40711,CNG,Manual,First,Trustmark Dealer,30.43,2714.79,126.74,140.4,3,3013022
+Renault,2019,101733,Petrol,Automatic,First,Dealer,20.24,3265.91,91.97,196.73,2,2965621
+Tata,2015,59314,Petrol,Automatic,Second,Individual,18.37,968.61,55.43,60.0,2,2538569
+Maruti,2012,85776,Diesel,Manual,First,Trustmark Dealer,24.81,1356.73,65.58,62.84,2,2854104
+Volkswagen,2019,151577,Petrol,Manual,Second,Trustmark Dealer,19.45,1821.16,76.3,105.4,2,2224170
+Tata,2017,61119,CNG,Manual,First,Individual,28.82,2975.64,90.21,160.41,2,2379110
+Mahindra,2018,43377,LPG,Manual,Second,Individual,18.49,2097.75,78.84,146.73,2,2148626
+Toyota,2004,39095,Petrol,Manual,Second,Individual,17.44,2731.68,97.02,147.2,2,2108811
+Skoda,2001,148779,Diesel,Automatic,Fourth & Above,Individual,24.18,3211.0,147.55,198.65,3,568768
+Mahindra,2009,53643,Petrol,Manual,First,Dealer,17.8,3266.3,91.62,202.14,2,2012503
+Honda,2010,163395,Diesel,Manual,Fourth & Above,Trustmark Dealer,21.76,1333.18,109.27,95.5,3,1573441
+Mahindra,2010,13431,Petrol,Manual,Second,Individual,20.04,2943.51,146.89,150.65,3,2205042
+Volkswagen,2003,54385,Diesel,Manual,Fourth & Above,Individual,20.69,1869.87,107.51,103.52,3,790595
+Skoda,2009,86527,Petrol,Manual,Second,Individual,22.04,1787.98,72.78,109.82,2,1526504
+Renault,2018,44437,Diesel,Manual,First,Dealer,20.11,1816.04,40.0,92.52,2,2219021
+Tata,2000,165046,CNG,Manual,First,Dealer,25.08,2772.39,77.13,140.99,2,881212
+Skoda,2009,13747,Petrol,Manual,First,Individual,22.74,2372.48,80.94,140.07,2,2241556
+Tata,2000,188020,Petrol,Manual,First,Individual,18.54,1225.68,75.01,75.37,2,1029262
+Maruti,2015,106244,Diesel,Manual,First,Dealer,21.27,1063.57,98.8,60.0,2,2846643
+Skoda,2014,121973,Diesel,Manual,First,Dealer,19.44,2279.66,113.93,139.75,3,2123621
+Hyundai,2002,144932,Diesel,Manual,First,Individual,18.69,2395.35,129.71,147.73,3,1843103
+Renault,2006,126604,Diesel,Manual,First,Dealer,25.92,2679.28,66.8,135.94,2,1238200
+Skoda,2008,133353,Petrol,Manual,First,Dealer,17.39,867.88,61.23,60.37,2,1598633
+Skoda,2009,24156,Diesel,Automatic,Second,Individual,23.73,3071.89,100.25,192.06,3,2116202
+Volkswagen,2012,159772,Petrol,Automatic,First,Individual,17.41,1711.92,77.92,98.36,2,1894034
+Hyundai,2012,173448,LPG,Automatic,First,Individual,23.67,2721.54,48.85,159.35,2,2235730
+Toyota,2003,181687,Petrol,Manual,First,Individual,13.02,1568.41,129.55,78.87,3,2201865
+Skoda,2010,41088,Petrol,Manual,First,Trustmark Dealer,20.56,3052.17,110.63,191.91,3,2334884
+Tata,2010,179509,Petrol,Manual,Fourth & Above,Trustmark Dealer,23.37,2557.17,132.42,130.0,3,1223077
+Volkswagen,2014,112246,Petrol,Manual,First,Dealer,17.63,1674.74,62.98,81.78,2,1894781
+Mahindra,2011,143587,Petrol,Manual,Fourth & Above,Dealer,13.41,1543.74,120.69,77.36,3,1292228
+Ford,2012,170794,Petrol,Automatic,Third,Individual,12.62,3492.26,128.91,203.09,3,2110544
+Renault,2010,154533,Petrol,Manual,First,Individual,16.88,3461.82,108.38,178.99,3,1872271
+Toyota,2007,60586,Petrol,Manual,First,Individual,21.69,993.9,118.16,60.0,3,2877009
+Maruti,2013,197142,Petrol,Manual,First,Trustmark Dealer,23.08,3278.63,140.28,183.65,3,3227746
+Renault,2000,48717,Diesel,Manual,Second,Dealer,23.32,1072.94,94.15,72.65,2,717739
+Ford,2000,14284,Petrol,Manual,Third,Dealer,19.77,2911.27,171.07,154.99,3,1107491
+Volkswagen,2023,187105,Diesel,Automatic,First,Dealer,20.04,2987.82,102.32,162.9,3,2697740
+Maruti,2019,73286,Petrol,Manual,First,Trustmark Dealer,25.39,3302.87,148.35,200.42,3,4103272
+Maruti,2020,78430,LPG,Automatic,Third,Individual,21.19,2105.16,67.44,103.81,2,2243813
+Ford,2020,135658,Petrol,Manual,Second,Dealer,23.75,3415.32,76.05,184.56,2,2314741
+Toyota,2009,71540,Petrol,Automatic,First,Trustmark Dealer,24.23,2971.51,137.37,147.47,3,3816259
+Honda,2014,80993,Petrol,Manual,Third,Individual,15.87,1895.17,148.95,97.18,3,2317676
+Ford,2008,42400,CNG,Manual,Third,Individual,30.47,3229.76,109.93,151.98,3,1486106
+Mahindra,2003,47743,Petrol,Automatic,First,Individual,15.17,1382.67,117.38,68.83,3,2111007
+Maruti,2016,99361,CNG,Automatic,First,Dealer,30.46,2798.85,95.12,179.61,2,3335215
+Mahindra,2000,134522,Petrol,Automatic,Third,Individual,12.35,2656.15,71.8,157.03,2,949199
+Ford,2020,90472,Diesel,Automatic,First,Trustmark Dealer,22.22,2538.87,160.66,143.15,3,3950106
+Hyundai,2006,91793,Petrol,Manual,Third,Dealer,20.92,2163.16,101.84,114.44,3,1557943
+Toyota,2003,60356,Diesel,Manual,First,Individual,19.27,1331.77,114.83,60.0,3,2337677
+Hyundai,2003,112062,Petrol,Manual,Third,Individual,17.6,2144.54,96.52,147.83,2,1557292
+Ford,2022,14839,Petrol,Manual,First,Dealer,26.76,1200.68,84.77,78.45,2,3176243
+Maruti,2021,140449,Petrol,Manual,First,Dealer,17.67,2934.9,111.69,144.6,3,3189664
+Mahindra,2005,55078,Petrol,Manual,Second,Dealer,19.45,2976.12,102.86,178.3,3,1440923
+Skoda,2018,170592,Diesel,Manual,Third,Individual,25.28,1394.18,70.73,91.54,2,1642154
+Volkswagen,2016,50801,Petrol,Manual,First,Dealer,18.1,1841.82,45.81,100.59,2,2133934
+Renault,2012,122243,Diesel,Manual,First,Individual,25.03,1203.78,197.93,69.67,3,2129795
+Mahindra,2016,42978,LPG,Automatic,First,Individual,21.88,852.95,40.0,60.0,2,2763523
+Skoda,2010,162780,Diesel,Manual,First,Individual,19.42,2301.84,81.81,135.49,2,1764106
+Skoda,2004,53821,Diesel,Manual,First,Trustmark Dealer,25.21,2329.4,70.36,120.68,2,1247917
+Toyota,2002,136954,CNG,Manual,First,Dealer,21.9,1169.81,40.0,60.0,2,1667196
+Tata,2011,59070,Petrol,Automatic,Second,Trustmark Dealer,23.34,909.37,66.84,60.0,2,2296702
+Maruti,2000,144769,Diesel,Manual,First,Individual,20.9,2555.8,133.41,125.29,3,1781460
+Tata,2011,134528,Petrol,Automatic,Second,Individual,21.78,2915.01,91.36,140.17,2,2026131
+Volkswagen,2001,13618,Diesel,Automatic,Second,Individual,20.56,2662.52,113.03,130.45,3,1243270
+Tata,2013,128185,Diesel,Automatic,Third,Dealer,26.68,2552.52,53.74,150.2,2,1542018
+Hyundai,2004,184193,Diesel,Manual,Second,Trustmark Dealer,23.23,3319.71,111.01,151.35,3,1772043
+Mahindra,2011,91479,Petrol,Manual,First,Individual,17.6,2416.12,127.37,122.96,3,2517149
+Toyota,2022,71760,Petrol,Manual,First,Individual,22.23,2655.91,109.58,126.07,3,4057280
+Mahindra,2009,13709,CNG,Manual,Fourth & Above,Dealer,26.42,3127.68,115.44,178.73,3,1193344
+Maruti,2022,122563,CNG,Manual,First,Individual,26.38,1356.33,88.71,80.12,2,3373775
+Renault,2007,79626,Diesel,Automatic,First,Individual,20.18,1380.83,118.79,60.0,3,2031455
+Ford,2023,154758,Diesel,Automatic,First,Dealer,20.1,2919.38,83.64,168.27,2,3193706
+Toyota,2016,122463,Diesel,Manual,First,Individual,17.34,1015.04,109.2,79.91,3,3112541
+Mahindra,2012,132316,Petrol,Automatic,Second,Dealer,18.22,2680.57,108.06,155.81,3,2169008
+Maruti,2002,57914,Petrol,Manual,First,Individual,15.21,3439.82,120.29,189.99,3,2422627
+Volkswagen,2014,129706,Petrol,Manual,First,Individual,14.01,1790.79,112.45,95.19,3,2204024
+Maruti,2013,65582,Diesel,Automatic,First,Dealer,26.17,1793.83,101.94,84.3,3,3100051
+Honda,2009,146716,Petrol,Automatic,Second,Individual,17.69,3435.39,93.29,184.47,2,2351867
+Skoda,2020,118550,LPG,Manual,Second,Dealer,21.78,2353.98,98.77,118.74,2,1675877
+Ford,2014,172006,Diesel,Manual,First,Individual,22.1,882.34,40.0,60.0,2,2480536
+Renault,2006,146504,Diesel,Manual,Third,Dealer,24.37,2818.91,136.05,179.9,3,943411
+Mahindra,2004,162467,Petrol,Manual,First,Individual,21.93,1123.53,91.79,74.75,2,1639390
+Mahindra,2003,156598,Diesel,Manual,First,Individual,23.73,2959.13,112.4,158.4,3,1339450
+Hyundai,2011,112605,Petrol,Manual,First,Dealer,25.26,3216.68,102.46,183.67,3,2456347
+Skoda,2023,188430,Petrol,Manual,Second,Dealer,20.59,2948.97,65.77,183.95,2,2199516
+Renault,2009,47690,LPG,Manual,Second,Individual,18.66,1904.83,45.4,135.17,2,1443673
+Skoda,2019,104254,Petrol,Manual,Third,Dealer,15.88,3254.25,166.44,197.91,3,1935204
+Tata,2009,172250,Petrol,Manual,First,Individual,18.44,1339.66,76.51,84.17,2,1831915
+Tata,2000,46383,Petrol,Manual,Second,Individual,18.65,2297.41,139.54,125.34,3,1437146
+Renault,2011,112176,Petrol,Manual,First,Trustmark Dealer,11.36,1237.31,95.31,74.61,2,2109330
+Mahindra,2004,115424,Diesel,Manual,Second,Dealer,20.47,1466.8,40.0,89.12,2,1300487
+Honda,2000,65363,CNG,Manual,First,Dealer,23.1,1124.92,65.51,65.39,2,1506301
+Tata,2009,161528,Petrol,Manual,First,Individual,18.28,3070.82,111.8,151.79,3,2044375
+Toyota,2020,111533,CNG,Manual,Second,Trustmark Dealer,29.86,2844.99,84.46,143.16,2,2915426
+Tata,2009,130323,CNG,Manual,First,Individual,26.65,1636.37,60.87,121.3,2,1772078
+Toyota,2023,73871,Petrol,Manual,First,Individual,20.91,2748.08,104.69,161.68,3,4288979
+Skoda,2003,161091,LPG,Manual,First,Individual,25.39,848.15,125.64,60.0,3,1147087
+Maruti,2020,170841,Diesel,Automatic,First,Individual,19.77,1748.66,115.65,83.84,3,3860407
+Volkswagen,2009,115500,Petrol,Automatic,First,Dealer,16.37,3188.62,135.24,157.5,3,2104653
+Maruti,2015,153462,Petrol,Manual,Second,Dealer,17.99,2734.49,153.7,131.11,3,2498492
+Toyota,2005,69014,Petrol,Manual,First,Trustmark Dealer,20.12,3111.97,140.72,166.47,3,2772184
+Maruti,2020,159742,CNG,Manual,Third,Dealer,31.85,1931.97,90.32,96.96,2,1934186
+Hyundai,2013,56607,Diesel,Manual,Second,Trustmark Dealer,30.54,2565.61,103.21,133.54,3,2574788
+Tata,2012,97806,Diesel,Automatic,Fourth & Above,Individual,19.69,821.89,129.36,60.0,3,1454707
+Tata,2009,44267,CNG,Manual,First,Individual,27.15,946.53,56.18,60.0,2,1910055
+Honda,2016,21268,Petrol,Automatic,Second,Dealer,19.58,821.99,73.1,60.0,2,2843634
+Volkswagen,2020,199733,Diesel,Manual,First,Individual,21.36,2586.46,131.42,168.26,3,2552636
+Mahindra,2015,96698,Petrol,Automatic,First,Trustmark Dealer,19.11,2319.11,96.64,131.63,2,3308804
+Renault,2009,82237,CNG,Manual,First,Dealer,32.1,3377.52,107.96,152.08,3,1610414
+Renault,2015,177959,Petrol,Automatic,Second,Trustmark Dealer,17.92,1086.08,101.97,60.0,3,2276499
+Tata,2021,128513,Petrol,Manual,First,Individual,17.19,1740.89,93.17,103.13,2,2932732
+Ford,2005,91261,LPG,Manual,First,Dealer,24.26,1820.51,99.3,87.07,2,1419462
+Mahindra,2002,40458,Diesel,Manual,First,Dealer,18.47,2067.47,119.07,117.29,3,1731463
+Skoda,2012,125974,LPG,Manual,First,Individual,25.05,1929.64,85.84,136.53,2,1615425
+Ford,2015,122699,Petrol,Manual,First,Individual,16.79,1193.2,75.57,65.13,2,2674179
+Maruti,2002,74209,Petrol,Automatic,First,Dealer,19.17,2922.99,57.25,138.0,2,2245196
+Skoda,2000,93449,CNG,Manual,First,Trustmark Dealer,26.77,2655.91,84.39,166.07,2,1014875
+Skoda,2002,52013,Petrol,Manual,First,Individual,17.92,1760.18,56.65,97.58,2,1491550
+Hyundai,2016,144493,Petrol,Automatic,First,Individual,23.44,1415.18,91.31,60.0,2,3457527
+Honda,2018,56330,Petrol,Automatic,First,Individual,20.36,3095.72,111.98,154.69,3,4233510
+Renault,2006,90384,Petrol,Manual,Third,Individual,23.07,1953.26,104.72,90.53,3,1275197
+Skoda,2002,162153,CNG,Manual,Second,Dealer,29.72,1052.36,43.32,60.0,2,768466
+Tata,2016,197561,Petrol,Manual,First,Trustmark Dealer,24.71,3288.83,110.19,192.7,3,2665951
+Tata,2001,61384,Petrol,Automatic,First,Dealer,23.81,1860.29,41.26,110.07,2,1647217
+Skoda,2021,85648,Diesel,Automatic,First,Dealer,22.3,864.73,40.0,61.74,2,2775838
+Skoda,2017,88407,Petrol,Manual,First,Individual,15.16,2871.38,143.97,160.08,3,2786672
+Tata,2010,86160,Petrol,Manual,First,Dealer,19.01,3407.76,144.58,170.17,3,2107644
+Maruti,2005,90133,Petrol,Manual,First,Dealer,19.59,2941.13,91.62,162.6,2,2076564
+Renault,2013,40954,Petrol,Manual,First,Individual,13.88,3073.47,103.73,182.37,3,2336530
+Ford,2010,13487,Petrol,Manual,First,Individual,20.33,1516.5,115.27,98.62,3,2712231
+Volkswagen,2006,169869,Diesel,Manual,Second,Dealer,23.63,805.22,91.27,60.0,2,1097384
+Renault,2022,18494,Diesel,Manual,First,Trustmark Dealer,19.57,2639.55,95.93,164.41,2,3374666
+Toyota,2003,79396,Petrol,Manual,Third,Dealer,18.31,1370.13,92.05,69.29,2,1487152
+Hyundai,2012,102738,Diesel,Automatic,Third,Individual,20.85,2895.66,101.52,158.76,3,2216415
+Volkswagen,2009,67914,Petrol,Manual,First,Individual,18.43,1024.64,84.33,66.53,2,1764456
+Volkswagen,2002,105325,Petrol,Manual,Second,Trustmark Dealer,19.6,3445.96,118.39,192.41,3,1209407
+Maruti,2015,12303,Petrol,Automatic,Second,Trustmark Dealer,17.25,1119.53,119.55,79.78,3,3602014
+Maruti,2020,171114,Petrol,Manual,First,Dealer,22.22,2099.73,105.05,117.19,3,3184681
+Mahindra,2004,171316,Diesel,Automatic,Second,Dealer,20.35,2195.46,81.87,108.25,2,1285312
+Ford,2010,146926,Diesel,Manual,First,Individual,24.16,2970.49,128.14,154.69,3,2211141
+Renault,2017,162332,Diesel,Automatic,Fourth & Above,Dealer,23.41,2805.37,105.17,142.7,3,1116043
+Skoda,2005,193062,CNG,Manual,First,Individual,27.45,1204.56,125.88,77.43,3,1355710
+Toyota,2016,124938,Diesel,Manual,First,Individual,21.34,808.43,76.53,60.0,2,3146621
+Ford,2015,152351,LPG,Manual,First,Dealer,19.0,1693.4,68.75,94.45,2,1748205
+Skoda,2018,83554,Petrol,Manual,First,Dealer,21.29,1431.88,123.7,101.66,3,2736499
+Hyundai,2023,103440,Diesel,Automatic,First,Dealer,21.73,1302.86,72.88,90.94,2,3592460
+Ford,2018,77242,Diesel,Manual,Third,Trustmark Dealer,16.32,1592.15,116.77,60.0,3,2191301
+Mahindra,2016,172954,CNG,Automatic,First,Individual,23.54,1275.62,44.38,62.29,2,2858750
+Volkswagen,2005,132334,Diesel,Automatic,Third,Dealer,21.36,2158.67,122.65,113.19,3,987125
+Skoda,2007,187905,Diesel,Manual,First,Dealer,23.76,1346.15,45.09,74.57,2,1114741
+Hyundai,2012,187868,LPG,Manual,First,Dealer,22.17,3481.71,154.51,183.0,3,2204855
+Tata,2006,153858,Electric,Automatic,First,Trustmark Dealer,7.07,2088.25,40.0,137.29,2,1517360
+Maruti,2004,59050,Petrol,Manual,First,Individual,22.94,2830.82,142.95,170.33,3,2558589
+Toyota,2021,26482,Petrol,Manual,First,Dealer,14.29,3253.82,131.11,193.07,3,3790310
+Mahindra,2013,127428,Petrol,Manual,Second,Individual,18.43,3442.16,53.5,188.07,2,2087884
+Maruti,2016,61068,Diesel,Manual,First,Individual,21.73,1720.98,55.51,124.15,2,3213955
+Maruti,2012,16792,Diesel,Manual,First,Individual,22.71,1054.37,64.59,64.88,2,2923808
+Renault,2001,170888,Diesel,Manual,Fourth & Above,Individual,19.88,906.52,153.89,62.89,3,801031
+Skoda,2012,99167,LPG,Manual,Second,Dealer,22.31,3116.47,160.69,184.78,3,1435998
+Mahindra,2015,20092,Diesel,Manual,First,Individual,28.36,2080.68,134.55,125.77,3,2845488
+Honda,2014,75466,Petrol,Manual,First,Individual,14.12,1297.69,88.95,100.26,2,3017680
+Tata,2015,99395,Petrol,Manual,Second,Individual,18.39,2502.08,99.03,133.71,2,2234239
+Toyota,2020,154904,Petrol,Manual,First,Individual,15.76,1231.0,50.14,76.91,2,3514065
+Renault,2020,105993,CNG,Manual,Third,Trustmark Dealer,24.18,2704.53,99.83,133.33,2,1748594
+Renault,2021,129884,Petrol,Manual,Second,Individual,14.63,2390.66,57.97,121.41,2,2506471
+Tata,2017,89624,Petrol,Manual,First,Dealer,22.71,2176.82,72.81,125.36,2,2403684
+Volkswagen,2001,142815,Petrol,Manual,First,Trustmark Dealer,19.09,2153.77,94.07,135.76,2,1141514
+Maruti,2010,166386,Petrol,Manual,First,Individual,12.5,1967.3,69.19,107.63,2,2719297
+Skoda,2020,78487,Petrol,Manual,First,Trustmark Dealer,18.48,1066.37,54.88,60.0,2,3004935
+Mahindra,2010,70153,Diesel,Manual,Fourth & Above,Trustmark Dealer,20.73,3083.19,116.3,182.76,3,1260200
+Skoda,2011,195518,Petrol,Automatic,First,Dealer,13.56,1403.43,166.97,63.56,3,2246400
+Maruti,2013,191568,Petrol,Manual,First,Individual,18.85,3155.66,66.89,182.98,2,2995470
+Hyundai,2018,41618,Diesel,Manual,First,Individual,18.67,2702.95,120.64,146.54,3,3416405
+Skoda,2007,108988,Petrol,Manual,Second,Individual,18.23,995.34,120.19,60.0,3,1692542
+Honda,2006,177224,CNG,Automatic,Third,Individual,31.48,1788.88,72.74,122.39,2,1732192
+Maruti,2005,105613,Petrol,Automatic,First,Individual,23.08,2897.52,112.16,169.6,3,2946506
+Volkswagen,2010,179754,Petrol,Manual,Fourth & Above,Trustmark Dealer,25.29,2272.48,119.01,158.08,3,1040029
+Renault,2000,194157,Diesel,Manual,Second,Individual,22.82,913.32,126.22,60.0,3,799955
+Maruti,2019,66099,Petrol,Manual,First,Individual,20.63,1541.79,154.41,109.94,3,3829210
+Mahindra,2019,151878,CNG,Manual,First,Trustmark Dealer,25.9,1969.01,132.5,112.32,3,2889859
+Mahindra,2001,39263,Petrol,Manual,Second,Trustmark Dealer,14.31,3177.48,136.42,156.68,3,1507830
+Mahindra,2005,13844,Diesel,Manual,First,Trustmark Dealer,18.71,1773.44,43.9,99.26,2,2058730
+Renault,2018,49588,Petrol,Automatic,First,Individual,16.47,1919.68,121.11,108.44,3,3179294
+Renault,2009,164765,Diesel,Manual,First,Dealer,26.73,1620.28,120.76,114.26,3,1567863
+Ford,2016,50891,Petrol,Manual,First,Dealer,20.86,2526.82,115.57,138.09,3,2771157
+Maruti,2012,94073,Diesel,Manual,Second,Dealer,24.65,2242.31,138.46,135.07,3,2329373
+Hyundai,2002,120685,Petrol,Automatic,First,Dealer,19.39,1955.17,78.59,97.92,2,1891729
+Toyota,2005,166807,Petrol,Manual,First,Individual,22.51,2135.39,144.3,109.65,3,2405536
+Tata,2022,120843,Diesel,Manual,First,Trustmark Dealer,21.52,925.77,80.58,62.74,2,3138243
+Mahindra,2015,57793,Petrol,Manual,First,Individual,17.87,2562.6,54.4,134.3,2,2784952
+Ford,2007,99733,Diesel,Manual,First,Individual,22.22,1176.72,94.55,73.48,2,2133977
+Volkswagen,2008,173348,Diesel,Manual,Second,Individual,17.83,1362.64,90.89,84.77,2,1246558
+Hyundai,2010,133261,CNG,Automatic,Third,Dealer,26.23,1740.34,97.48,99.46,2,1438784
+Honda,2019,35559,Petrol,Manual,First,Dealer,21.98,2218.05,113.8,123.84,3,3227095
+Toyota,2015,79978,Petrol,Automatic,First,Dealer,16.49,2344.05,129.03,128.01,3,3723253
+Mahindra,2017,140625,Petrol,Manual,Fourth & Above,Individual,14.76,3215.82,83.07,214.9,2,1521460
+Skoda,2023,94761,Diesel,Manual,First,Trustmark Dealer,28.36,1175.81,51.89,60.0,2,3068196
+Renault,2016,44486,Petrol,Automatic,Third,Dealer,17.21,2085.0,72.21,108.16,2,1964638
+Renault,2016,170877,Petrol,Automatic,First,Individual,20.93,3172.0,97.47,165.59,2,2684134
+Honda,2017,19463,Petrol,Manual,First,Trustmark Dealer,22.56,1053.56,55.66,60.0,2,3688636
+Hyundai,2017,180597,Petrol,Manual,Fourth & Above,Dealer,20.45,1688.51,88.0,103.24,2,1456133
+Renault,2000,43637,Diesel,Manual,Third,Dealer,17.23,1366.82,133.3,74.04,3,933978
+Toyota,2012,41426,Diesel,Manual,First,Individual,24.99,3142.92,127.46,168.03,3,3162549
+Skoda,2009,147675,Petrol,Automatic,First,Individual,17.16,1302.29,86.48,60.0,2,2172301
+Maruti,2000,32343,LPG,Manual,Fourth & Above,Individual,21.03,2603.43,124.51,136.35,3,1020540
+Hyundai,2002,70333,Petrol,Manual,Second,Individual,10.58,1817.51,105.72,115.02,3,1865007
+Skoda,2021,76253,Diesel,Manual,First,Trustmark Dealer,19.35,2896.26,74.16,185.01,2,3055951
+Tata,2002,168309,Diesel,Manual,Third,Dealer,21.04,2133.92,65.15,123.22,2,699218
+Honda,2008,185702,CNG,Manual,First,Individual,24.01,2168.07,69.25,120.38,2,2154742
+Toyota,2014,100296,CNG,Manual,Third,Individual,30.78,3332.13,115.24,183.29,3,2056096
+Toyota,2010,160782,Petrol,Manual,Second,Individual,20.23,3363.75,153.9,173.69,3,2501984
+Volkswagen,2017,17350,Diesel,Manual,First,Individual,25.78,1558.38,151.53,81.72,3,2684807
